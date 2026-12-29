@@ -1,0 +1,47 @@
+name: Update Gensokyo Profile
+
+on:
+  schedule:
+    # 每天北京时间 00:05 自动刷新语言魔力条、近期异变与每日符卡 + 弹幕贡献图
+    - cron: "5 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate Flandre Scarlet SVG assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Modolet
+        run: python3 scripts/generate_profile.py
+
+      - name: Generate Flandre Crimson-Gold Contribution Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Modolet
+          outputs: |
+            assets/flandre-snake.svg?palette=github-dark&color_snake=#ffd166&color_dots=#161b22,#4a1525,#8c1d3d,#d62851,#ff4d79
+
+      - name: Commit updated SVG assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(profile): 更新幻想乡动态状态与弹幕贡献图"
+            git push
+          else
+            echo "No changes to commit."
+          fi
