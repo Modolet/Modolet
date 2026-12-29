@@ -12,32 +12,14 @@
 
 ### ✦ 禁忌「フォーオブアカインド」· Taboo "Four of a Kind" · 四重存在
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Modolet/gpui-liveplot">
-        <img src="./assets/card-1.svg" alt="gpui-liveplot" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Modolet/gpui_xterm">
-        <img src="./assets/card-2.svg" alt="gpui_xterm" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Modolet/computer-use-linux">
-        <img src="./assets/card-3.svg" alt="computer-use-linux" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Modolet/xxvim">
-        <img src="./assets/card-4.svg" alt="xxvim" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Modolet/gpui-liveplot"><img src="./assets/card-1.svg" alt="gpui-liveplot" width="49%" /></a>
+  <a href="https://github.com/Modolet/gpui_xterm"><img src="./assets/card-2.svg" alt="gpui_xterm" width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Modolet/computer-use-linux"><img src="./assets/card-3.svg" alt="computer-use-linux" width="49%" /></a>
+  <a href="https://github.com/Modolet/xxvim"><img src="./assets/card-4.svg" alt="xxvim" width="49%" /></a>
+</p>
 
 <p align="center">
   <sub>
@@ -64,4 +46,3 @@
 <div align="center">
   <img src="./assets/footer.svg" alt="Scarlet Basement Footer" width="100%" />
 </div>
-<!-- scarlet-profile -->
