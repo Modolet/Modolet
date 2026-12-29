@@ -64,3 +64,4 @@
 <div align="center">
   <img src="./assets/footer.svg" alt="Scarlet Basement Footer" width="100%" />
 </div>
+<!-- scarlet-profile -->
