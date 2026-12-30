@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="584" height="172" viewBox="0 0 584 172" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="176" viewBox="0 0 422 176" fill="none">
   <defs>
     <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#14101e"/>
       <stop offset="100%" stop-color="#1e1224"/>
     </linearGradient>
-    <radialGradient id="cornerGlow" cx="0.95" cy="0.15" r="0.55">
-      <stop offset="0%" stop-color="#ff8c42" stop-opacity="0.26"/>
+    <radialGradient id="cornerGlow" cx="0.95" cy="0.15" r="0.58">
+      <stop offset="0%" stop-color="#ff8c42" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#ff8c42" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -15,37 +15,37 @@
       0%, 100% { opacity: 0.72; transform: scale(1); }
       50% { opacity: 1; transform: scale(1.08); }
     }
-    .gem { animation: gemPulse 3.5s ease-in-out infinite; transform-origin: 544px 36px; }
+    .gem { animation: gemPulse 3.5s ease-in-out infinite; transform-origin: 386px 34px; }
   </style>
 
-  <rect x="0.75" y="0.75" width="582.5" height="170.5" rx="14" fill="url(#cbg)" stroke="#ff8c42" stroke-opacity="0.50" stroke-width="1.2"/>
-  <rect x="1" y="1" width="582" height="170" rx="14" fill="url(#cornerGlow)"/>
-  <rect x="1" y="20" width="4.5" height="132" rx="2.25" fill="#ff8c42"/>
+  <rect x="0.75" y="0.75" width="420.5" height="174.5" rx="13" fill="url(#cbg)" stroke="#ff8c42" stroke-opacity="0.52" stroke-width="1.2"/>
+  <rect x="1" y="1" width="420" height="174" rx="13" fill="url(#cornerGlow)"/>
+  <rect x="1" y="18" width="4.5" height="140" rx="2.25" fill="#ff8c42"/>
 
-  <text x="26" y="32" fill="#ff8c42" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.5" font-weight="700" letter-spacing="0.6">SPELL II · 禁忌「レーヴァテイン」</text>
+  <text x="22" y="31" fill="#ff8c42" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12" font-weight="700">SPELL II · 禁忌「レーヴァテイン」</text>
 
   <g class="gem">
-    <polygon points="544,21 554,36 544,51 534,36" fill="#ff8c42" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.5" stroke-width="0.8"/>
-    <polygon points="544,21 549,36 544,51" fill="#ffffff" fill-opacity="0.25"/>
+    <polygon points="386,20 395,34 386,48 377,34" fill="#ff8c42" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.5" stroke-width="0.8"/>
+    <polygon points="386,20 390.5,34 386,48" fill="#ffffff" fill-opacity="0.25"/>
   </g>
 
-  <text x="26" y="66" fill="#ffffff" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="22" font-weight="700">gpui_xterm</text>
-  <text x="26" y="92" fill="#f5e0dc" font-family='"Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' font-size="13.2" font-weight="500">Reusable xterm-grade terminal emulator widget for GPUI</text>
-  <text x="26" y="112" fill="#a6adc8" font-family='"Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' font-size="12">「嵌入图形结界的原生终端之刃」</text>
+  <text x="22" y="66" fill="#ffffff" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="22" font-weight="800">gpui_xterm</text>
+  <text x="22" y="93" fill="#f5e0dc" font-family='"Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' font-size="13.5" font-weight="500">Reusable xterm terminal emulator widget for GPUI</text>
+  <text x="22" y="115" fill="#bac2de" font-family='"Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' font-size="13">「嵌入图形结界的原生终端之刃」</text>
 
   
-    <g transform="translate(26, 126)">
-      <rect width="56" height="24" rx="12" fill="#ff8c42" fill-opacity="0.12" stroke="#ff8c42" stroke-opacity="0.45" stroke-width="0.9"/>
-      <text x="28.0" y="16" fill="#cdd6f4" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11" text-anchor="middle">GPUI</text>
+    <g transform="translate(22, 132)">
+      <rect width="56" height="25" rx="12.5" fill="#ff8c42" fill-opacity="0.13" stroke="#ff8c42" stroke-opacity="0.48" stroke-width="1"/>
+      <text x="28.0" y="16.8" fill="#cdd6f4" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.8" font-weight="500" text-anchor="middle">GPUI</text>
     </g>
-    <g transform="translate(92, 126)">
-      <rect width="90" height="24" rx="12" fill="#ff8c42" fill-opacity="0.12" stroke="#ff8c42" stroke-opacity="0.45" stroke-width="0.9"/>
-      <text x="45.2" y="16" fill="#cdd6f4" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11" text-anchor="middle">alacritty</text>
+    <g transform="translate(86, 132)">
+      <rect width="90" height="25" rx="12.5" fill="#ff8c42" fill-opacity="0.13" stroke="#ff8c42" stroke-opacity="0.48" stroke-width="1"/>
+      <text x="45.1" y="16.8" fill="#cdd6f4" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.8" font-weight="500" text-anchor="middle">alacritty</text>
     </g>
-    <g transform="translate(192, 126)">
-      <rect width="83" height="24" rx="12" fill="#ff8c42" fill-opacity="0.12" stroke="#ff8c42" stroke-opacity="0.45" stroke-width="0.9"/>
-      <text x="41.4" y="16" fill="#cdd6f4" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11" text-anchor="middle">Terminal</text>
+    <g transform="translate(184, 132)">
+      <rect width="82" height="25" rx="12.5" fill="#ff8c42" fill-opacity="0.13" stroke="#ff8c42" stroke-opacity="0.48" stroke-width="1"/>
+      <text x="41.2" y="16.8" fill="#cdd6f4" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.8" font-weight="500" text-anchor="middle">Terminal</text>
     </g>
 
-  <text x="556" y="143" fill="#ff8c42" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.5" font-weight="600" text-anchor="end">Rust ↗</text>
+  <text x="398" y="149" fill="#ff8c42" font-family='"JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12.5" font-weight="700" text-anchor="end">Rust ↗</text>
 </svg>
